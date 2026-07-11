@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variety</title>
+</head>
+<body>
+    <style>
+        h1 {
+        text-align: center;
+        color: #d9534f;
+        padding: 20px;
+        font-size: 34px;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        border: 2px solid #f2c2c2;
+    }
+
+    .card h2 {
+        margin: 0;
+        color: #d9534f;
+    }
+
+    .price {
+        color: green;
+        font-weight: bold;
+        margin: 5px 0;
+    }
+    .images {
+        height: 150px;
+        width: 150px;
+
+    }
+    </style>
+    <div class="container">
+
+    <div class="card">
+        <h2>Gud Til Gajak</h2>
+        <img class="images" src="images/gud gajak.jpg">
+        <p class="price">₹200/Kg</p>
+        <p>Shudh jaggery + til ka lajawab swad.</p>
+    </div>
+
+    <div class="card">
+        <h2>Til Bahar Gajak</h2>
+        <img class="images" src="images/til bahar.jpg" >
+        <p class="price">₹220/Kg</p>
+        <p>Patli aur crunchi special til gajak.</p>
+    </div>
+
+    <div class="card">
+        <h2>Roll Gajak</h2>
+        <img class="images" src="images/roll gajak.webp" alt="">
+        <p class="price">₹220/Kg</p>
+        <p>Special roll gajak.</p>
+    </div>
+
+    <div class="card">
+        <h2>Khoya Gajak</h2>
+        <img class="images" src="images/khoya gajak.jpg">
+        <p class="price">₹300/Kg</p>
+        <p>Mixture of khoya and dryfruits .</p>
+    </div>
+
+    <div class="card">
+        <h2>Peanut Chikki</h2>
+        <img class="images" src="images/Peanuts-Chikki.webp">
+        <p class="price">₹160/Kg</p>
+        <p>Bhuney moongfali & gud ka perfect combo.</p>
+    </div>
+
+    <div class="card">
+        <h2>Rewari</h2>
+        <p class="price">₹240/Kg</p>
+        <p>Til aur sugar ki traditional mithaas.</p>
+    </div>
+
+    <div class="card">
+        <h2>Kaju Gajak</h2>
+        <p class="price">₹520/Kg</p>
+        <p>Soft kaju-based premium gajak.</p>
+    </div>
+</body>
+</html>

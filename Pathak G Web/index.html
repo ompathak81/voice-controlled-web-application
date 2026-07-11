@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pathak Ji Gajak Petha Namkeen Store</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Pathak Ji Gajak Petha Shop</div>
+         <button class="btn" onclick="startListening()">Start Voice</button>
+            <p id="result"></p>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+        <h1> Aisa Swaad Jo Humesha rahe yaad</h1>
+        <p class="content-size">
+            हमारे Pathak Ji Gajak Petha Namkeen Shop में आपको मिलता है शुद्धता, गुणवत्ता और परंपरा का असली संगम।
+            यहाँ पर हर उत्पाद शुद्ध देसी सामग्रियों से और वर्षों पुराने अनुभव से तैयार किया जाता है।  
+            चाहे बात हो कुरकुरी गजक की, ताजे पेठे की या मसालेदार नमकीन की—हर स्वाद में आपको मिलेगा भरोसा
+            और घर जैसा प्यार। एक बार चखने पर आप हमारे नियमित ग्राहक बन जाएंगे।
+        </p>
+    </section>
+     <img height="150px" width="150px" src="images/khoya gajak.jpg">
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p class="content-size">
+           Established in the year 1985 at Kanpur(UP, India) by Shri Pradeep Pathak. Now "Shivam Pathak” ji highly engaged in manufacturing and supplying marvelous range of Gazak and Petha. We have started as a small firm but since then we have emerged as a trustworthy organization in the <br> Features like - mouth watering taste, finest quality and hygiene are the trademarks of our products. <br> These are manufactured using the high grade ingredients and are in total conformity with set international norms. The raw material used to manufacture these products is sourced from only proficient and experienced vendors. We are offering these delicious ranges of food products to our valuable customers at market leading price range.
+
+<h2>Why Us?</h2>
+<p class="content-size">We are highly responsible for manufacturing and supplying exceptional quality Gazak and Petha’s. These are manufactured measuring the various tastes of our customers and also delivered at stipulated time frame. There are various factors that have attributed to our success and have made us one of the leading suppliers, some of them are:</p>
+<ul class="content-size"> 
+    <li> Effective packaging </li>
+<li>Free from chemicals, artificial colors and other</li>
+<li>Reasonable prices</li>
+<li>Efficient team members</li>
+<li>State-of-the-art infrastructure</li>
+<li>Customer centric approach</li>
+
+</ul>
+        </p>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <div class="product-grid">
+
+            <div class="card">
+                <img src="images/gajak.jpg" alt="Gajak">
+                <h2>Gajak</h2>
+                <p class="content-size">Shudh til & desi ghee se tayyar.</p>
+                <button class="btn order-btn" onclick="orderNow('Gajak')">Order on WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="images/petha.webp" alt="Petha">
+                <h2>Petha</h2>
+                <p class="content-size">Agra ka asli lajawab swad.</p>
+                <button class="btn order-btn" onclick="orderNow('Petha')">Order on WhatsApp</button>
+            </div>
+
+            <div class="card">
+                <img src="images/namkeen.jpg" alt="Namkeen">
+                <h2>Namkeen</h2>
+                <p class="content-size">Taza, kurkura aur chatpata.</p>
+                <button class="btn order-btn" onclick="orderNow('Namkeen')">Order on WhatsApp</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p class="content-size">Apna message bheje, hum jaldi contact karenge!</p>
+
+        <form onsubmit="sendMessage(event)">
+            <input class="content-size" type="text" id="name" placeholder="Your Name" required>
+            <input class="content-size" type="text" id="mobile" placeholder="Mobile Number" required>
+            <textarea class="content-size" rows="5" placeholder="Your Message" required></textarea>
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+
+        <p id="response" style="color:green; font-weight:bold; margin-top:10px;"></p>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="feedback">
+        <h2>Feedback</h2>
+
+        <form onsubmit="submitFeedback(event)">
+            <select id="rating" required>
+                <option value="">Rating Choose Kare</option>
+                <option value="⭐">⭐</option>
+                <option value="⭐⭐">⭐⭐</option>
+                <option value="⭐⭐⭐">⭐⭐⭐</option>
+                <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+                <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+            </select>
+
+            <textarea class="content-size" rows="4" placeholder="Your Feedback" required></textarea>
+
+            <button class="btn" type="submit">Submit Feedback</button>
+        </form>
+
+        <p id="feedbackResponse" style="color:green; text-align:center; margin-top:10px;"></p>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="login">
+        <h2>Login</h2>
+
+        <form onsubmit="loginUser(event)">
+            <input type="text" id="user" placeholder="Username" required>
+            <input type="password" id="pass" placeholder="Password" required>
+            <button class="btn" type="submit">Login</button>
+        </form>
+
+        <p id="loginResponse" style="color:red; text-align:center; margin-top:10px;"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Order Online</h3>
+        <a href="https://www.zomato.com/" target="_blank" class="btn zomato">Order on Zomato</a>
+        <a href="https://www.indiamart.com/" target="_blank" class="btn indiamart">Order on IndiaMART</a>
+        © 2025 — Pathak Ji Gajak Petha Namkeen Store | Owner: Shree Pradeep Pathak
+    </footer>
+</body>
+</html>
